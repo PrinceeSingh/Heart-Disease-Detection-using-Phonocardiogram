@@ -1,0 +1,4 @@
+Source,N,Pct_Abnormal,AUC,F1
+physionet2016,4437,22.9,0.9647,0.8057
+circor2022,4315,14.9,0.9341,0.7072
+Overall,8752,19.0,0.9579,0.767

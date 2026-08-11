@@ -1,0 +1,24 @@
+{
+  "test_auc": 0.9579212344635499,
+  "test_auc_ci_lower": 0.9532075067394771,
+  "test_auc_ci_upper": 0.9625890054764236,
+  "test_auc_by_source": {
+    "circor2022": 0.9341239465179647,
+    "physionet2016": 0.9647090111381371
+  },
+  "cross_dataset_auc_gap": 0.03058506462017241,
+  "threshold": 0.6428950428962708,
+  "threshold_rationale": "Recall-constrained (min_recall=0.85); elbow of the precision/recall trade-off curve, chosen over the raw F1-optimum to keep a higher sensitivity floor appropriate for a screening tool. See notebook Step 10c.",
+  "test_f1_deploy": 0.7673092587564485,
+  "test_accuracy_deploy": 0.9020795246800731,
+  "sensitivity": 0.8501805054151624,
+  "specificity": 0.9142454160789845,
+  "f1_optimal_threshold": 0.7756386995315552,
+  "test_f1_optimal": 0.7779104427614952,
+  "test_f1_default": 0.7399303828940825,
+  "best_val_auc": 0.9527941120187544,
+  "best_epoch": 18,
+  "total_epochs_run": 28,
+  "norm_mean": -40.34532165527344,
+  "norm_std": 16.3919734954834
+}

@@ -1,0 +1,46 @@
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ── Virtual environments ─────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Testing / coverage ───────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ── Jupyter ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Streamlit ─────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Editors / OS ──────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ── Project-specific ──────────────────────────────────────────────
+# Large raw/intermediate data if ever synced locally — the pipeline is
+# fully reproducible from notebooks 01-05, so these don't need to be
+# committed. Trained model + results ARE committed (they're the actual
+# deliverables and small enough to track normally).
+data/raw/
+data/processed/
+*.wav
+!tests/**/*.wav          # keep any small fixture audio used by tests
+predictions/
+
+# Local scratch/output that shouldn't be versioned
+*.tmp
+tmp/

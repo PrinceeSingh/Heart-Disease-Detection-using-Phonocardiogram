@@ -1,0 +1,19 @@
+Noise Type,SNR (dB),AUC,F1
+Gaussian,30,0.9582,0.7681
+Gaussian,20,0.9582,0.7605
+Gaussian,15,0.9545,0.7525
+Gaussian,10,0.9293,0.7021
+Gaussian,5,0.811,0.5038
+Gaussian,0,0.5825,0.3173
+Breathing,30,0.9577,0.7668
+Breathing,20,0.9571,0.7716
+Breathing,15,0.954,0.7712
+Breathing,10,0.9357,0.7294
+Breathing,5,0.8303,0.5085
+Breathing,0,0.599,0.331
+Motion,30,0.959,0.7677
+Motion,20,0.9545,0.7546
+Motion,15,0.9363,0.7306
+Motion,10,0.8904,0.6643
+Motion,5,0.7799,0.49
+Motion,0,0.6322,0.3624

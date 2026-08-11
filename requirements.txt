@@ -1,0 +1,23 @@
+# PCG Heart Disease Detector — dashboard dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# After everything works end-to-end (Steps 1-5), run:
+#   pip freeze > requirements.txt
+# to lock in the exact versions that actually worked for you — loose
+# version ranges are fine for initial setup, but you want a reproducible
+# snapshot once the app is confirmed working.
+
+streamlit>=1.32
+torch>=2.1
+numpy>=1.24              # no upper bound — recent librosa/pywt support numpy 2.x,
+                          # and numpy<2.0 has no prebuilt wheel for newer Python
+                          # versions (e.g. 3.13/3.14), forcing a from-source build
+librosa>=0.10
+PyWavelets>=1.4
+scipy>=1.11
+Pillow>=10.0
+matplotlib>=3.7
+scikit-learn>=1.3
+pandas>=2.0
